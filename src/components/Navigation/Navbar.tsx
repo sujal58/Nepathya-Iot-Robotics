@@ -13,9 +13,12 @@ import {
   unionPng,
   schoolIcon,
 } from "@/assets/images";
+// import { useTheme } from "@/store/ThemeContext";
 
 function Navbar() {
   const [active, setActive] = useState(false);
+
+  // const { isDark, theme } = useTheme();
 
   useEffect(() => {
     const handleResize = () => {
@@ -107,7 +110,9 @@ function Navbar() {
         </div>
       </header>
 
-      <header className="relative flex justify-between px-6 md:px-2 md:justify-around items-center w-auto h-[12vh] border-b-2 z-50 border-border-button bg-white">
+      <header
+        className={`relative flex justify-between px-6 md:px-2 md:justify-around items-center w-auto h-[12vh] border-b-2 z-50 border-border-button bg-white`}
+      >
         <Link to={"/"} className="h-4/5 w-auto">
           <img
             src={unionPng}

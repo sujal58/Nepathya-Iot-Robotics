@@ -5,6 +5,7 @@ import "./App.css";
 import App from "./App.tsx";
 import { BrowserRouter as Router } from "react-router-dom";
 import { Toaster } from "./components/ui/toaster.tsx";
+// import ThemeContext from "@/store/ThemeContext.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

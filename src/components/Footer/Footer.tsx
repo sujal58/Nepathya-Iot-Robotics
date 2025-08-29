@@ -1,5 +1,4 @@
-import { callIcon, locationIcon, mailIcon } from "@/assets/images";
-import unionLogo from "/Nepathya-Iot-Robotics/union_png.png";
+import { callIcon, locationIcon, mailIcon, unionPng } from "@/assets/images";
 
 function Footer() {
   return (
@@ -7,7 +6,7 @@ function Footer() {
       <div className="flex flex-col lg:flex-row gap-5 bg-text-primary text-white px-5 py-5 h-full justify-center">
         <div className="lg:w-[40%] h-full flex flex-col space-y-5">
           <div className="flex items-center gap-2">
-            <img src={unionLogo} alt="club logo" className="h-[70px]" />
+            <img src={unionPng} alt="club logo" className="h-[70px]" />
             <h2 className="text-2xl font-semibold font-playfair">
               Nepathya Iot and Robotics Union
             </h2>
@@ -20,7 +19,7 @@ function Footer() {
           </span>
         </div>
         <div className="lg:w-[40%] space-y-5">
-          <div className="flex flex-col gap-10 text-sm sm:text-base md:text-lg">
+          <div className="flex flex-col gap-6 text-sm sm:text-base md:text-lg">
             <h3 className=" text-xl md:text-2xl font-playfair font-semibold">
               Contact Information
             </h3>
@@ -47,20 +46,20 @@ function Footer() {
 
             <div className="flex gap-1 md:gap-2">
               <img src={callIcon} alt="tel_icon" />
-              <a href="tel:9857043464" className="text-white">
-                071562537
+              <a href="tel:071562537" className="text-white">
+                071562537,
               </a>
               <a href="tel:9857043464" className="text-white">
-                9857043464
+                9857043464,
               </a>
-              <a href="tel:9857043464" className="text-white">
+              <a href="tel:9867712849" className="text-white">
                 9867712849
               </a>
             </div>
           </div>
         </div>
         <div className="lg:w-[20%]  ">
-          <div className="flex flex-col gap-6 md:gap-10 text-sm sm:text-base md:text-lg">
+          <div className="flex flex-col gap-6 md:gap-6 text-sm sm:text-base md:text-lg">
             <h3 className=" text-xl md:text-2xl font-playfair font-semibold">
               Useful Links
             </h3>
@@ -68,7 +67,7 @@ function Footer() {
               <a
                 href="https://tu.edu.np/"
                 target="_blank"
-                className="flex gap-1 md:gap-2 hover:text-text-primary"
+                className="flex gap-1 md:gap-2 hover:text-text-tertiary"
               >
                 Tribhuvan University
               </a>
@@ -76,7 +75,7 @@ function Footer() {
             <div className="flex">
               <a
                 href="https://nepathyacollege.edu.np/"
-                className="flex gap-1 md:gap-2 hover:text-text-primary"
+                className="flex gap-1 md:gap-2 hover:text-text-tertiary"
               >
                 Nepathya College
               </a>

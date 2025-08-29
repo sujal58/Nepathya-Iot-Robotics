@@ -1,12 +1,15 @@
 import { useEffect, useState } from "react";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import type { Container } from "@tsparticles/engine";
+import { useLocation } from "react-router-dom";
 // import { loadAll } from "@/tsparticles/all"; // if you are going to use `loadAll`, install the "@tsparticles/all" package too.
 // import { loadFull } from "tsparticles"; // if you are going to use `loadFull`, install the "tsparticles" package too.
 import { loadSlim } from "@tsparticles/slim"; // if you are going to use `loadSlim`, install the "@tsparticles/slim" package too.
 // import { loadBasic } from "@tsparticles/basic"; // if you are going to use `loadBasic`, install the "@tsparticles/basic" package too.
 
 const ParticleBackground = (props: { color: string }) => {
+  const location = useLocation();
+  console.log(location.pathname);
   const [init, setInit] = useState(false);
   useEffect(() => {
     initParticlesEngine(async (engine) => {
@@ -25,14 +28,18 @@ const ParticleBackground = (props: { color: string }) => {
 
   return (
     init && (
-      <div className="particle-container z-10 ">
+      <div className={`particle-container z-10 `}>
         <Particles
           id="tsparticles"
           particlesLoaded={particlesLoaded}
           options={{
             background: {
               color: {
-                value: "#ffffff",
+                value:
+                  location.pathname === "/get-in-touch" ||
+                  location.pathname == "/"
+                    ? "#ffff"
+                    : "none",
               },
             },
             fpsLimit: 120,

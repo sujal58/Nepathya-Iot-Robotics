@@ -27,7 +27,7 @@ function Work() {
   };
   return (
     <div
-      className="flex flex-col relative z-30 mt-5 space-y-3 pb-3 min-h-[82vh] bg-white border-b border-text-primary"
+      className="flex flex-col relative z-30 pt-5 space-y-3 pb-3 min-h-[82vh] bg-white border-b border-text-primary"
       id="works"
     >
       <div className="title text-text-primary font-playfair font-bold xs:text-xl sm:text-2xl md:text-4xl text-center relative z-20">

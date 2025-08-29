@@ -3,7 +3,7 @@ import Achievement from "./Achievement";
 import Work from "./Work";
 import GetInTouch from "./GetInTouch";
 import Upcoming from "./Upcoming";
-import Landing from "./Landing";
+import Landing from "./HeroSection";
 
 function Body() {
   return (
