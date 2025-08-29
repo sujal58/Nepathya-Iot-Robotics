@@ -3,6 +3,7 @@
 }
 
 body {
+  background-color: #121212 !important;
 }
 
 .section1 {
@@ -41,7 +42,7 @@ body {
       rgba(255, 255, 255, 0.3),
       rgba(255, 255, 255, 0.3)
     ),
-    url("src/assets/4884273.jpg");
+    url("/Nepathya-Iot-Robotics/4884273.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;

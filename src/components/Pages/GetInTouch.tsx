@@ -15,11 +15,11 @@ function GetInTouch() {
     "flex items-center p-1 text-black bg-white  rounded-xl cursor-pointer hover:bg-blue-500 hover:scale-150";
   return (
     <div
-      className="min-h-[82vh] space-y-10 mb-5 relative justify-center items-center max-w-screen "
+      className="min-h-[82vh] space-y-10 mb-5 relative justify-center items-center max-w-screen bg-white"
       id="get-in-touch"
     >
       {/* bg-gradient-to-r from-teal-500 to-text-secondary */}
-      <ParticleBackground color="black" />
+      {/* <ParticleBackground color="black" /> */}
       <div className="z-30 relative flex gap-5 justify-center items-center flex-col text-white text-center">
         <h2 className="font-playfair font-semibold text-text-secondary text-center text-2xl md:text-3xl leading-10">
           We'd Love to Hear From You!

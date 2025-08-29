@@ -4,10 +4,11 @@ import { useForm, SubmitHandler } from "react-hook-form";
 import ParticleBackground from "../particle/ParticleBackground";
 import emailjs from "@emailjs/browser";
 import { useToast } from "@/hooks/use-toast";
-// import InitEmailJs from "@/utils/EmailJs";
+import { useLocation } from "react-router-dom";
 
 function RegistrationForm() {
   const { toast } = useToast();
+  const location = useLocation();
 
   const emailJs_templateId = import.meta.env
     .VITE_EMAILJS_REGISTRATION_TEMPLATE_ID;
@@ -69,7 +70,12 @@ function RegistrationForm() {
       );
   };
   return (
-    <div className="flex relative justify-center items-center w-full min-h-screen bg-gradient-to-r from-teal-500 to-text-secondary bg-gray-100 ">
+    <div
+      className={`flex relative justify-center items-center w-full min-h-screen ${
+        location.pathname == "/join" &&
+        "bg-gradient-to-r from-teal-500 to-text-secondary"
+      }  bg-gray-100 `}
+    >
       <ParticleBackground color="" />
       <img src={vector1} alt="" className="absolute bottom-0 w-full z-20" />
       <img

@@ -28,9 +28,9 @@ function Team() {
   };
   return (
     <div
-      className="flex flex-col space-y-5 min-h-[82vh] relative z-30 border-b border-text-primary pb-5"
+      className=" flex flex-col space-y-5 min-h-[82vh] relative z-30 border-b border-text-primary pb-5"
       style={{
-        backgroundImage: "url(src/assets/team-bg.png)",
+        backgroundImage: "url(/Nepathya-Iot-Robotics/team-bg.png)",
         backgroundPosition: "center",
         backgroundSize: "cover",
         objectFit: "cover",
